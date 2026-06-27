@@ -1,0 +1,13 @@
+- generic [ref=e2]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "Courses" [ref=e6] [cursor=pointer]:
+        - /url: /courses
+      - link "About Us" [ref=e7] [cursor=pointer]:
+        - /url: /about
+  - generic [ref=e9]:
+    - navigation [ref=e11]:
+      - button "Beginner" [ref=e12] [cursor=pointer]
+      - button "Advanced" [active] [ref=e13] [cursor=pointer]
+    - main [ref=e14]:
+      - paragraph [ref=e16]: No advanced courses available.

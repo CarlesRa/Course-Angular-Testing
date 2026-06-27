@@ -1,0 +1,167 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link [ref=e320] [cursor=pointer]:
+          - /url: /courses
+          - text: Courses
+        - link [ref=e321] [cursor=pointer]:
+          - /url: /about
+          - text: About Us
+    - generic [ref=e9]:
+      - navigation [ref=e11]:
+        - button [ref=e322] [cursor=pointer]: Beginner
+        - button [ref=e323] [cursor=pointer]: Advanced
+      - main [ref=e14]:
+        - generic [ref=e189]:
+          - generic [ref=e190]:
+            - img [ref=e324]
+            - generic [ref=e193]:
+              - generic [ref=e195]: Angular Deep Dive Testing Course
+              - paragraph [ref=e197]: This course provides a deep dive into the Angular testing ecosystem, covering everything from basic unit testing.
+            - generic [ref=e198]:
+              - link [ref=e325] [cursor=pointer]:
+                - /url: /courses/1
+                - img [ref=e326]
+                - text: View Course
+              - button [ref=e327] [cursor=pointer]:
+                - img [ref=e328]
+                - text: Edit
+          - generic [ref=e203]:
+            - img [ref=e329]
+            - generic [ref=e206]:
+              - generic [ref=e208]: Angular Core Deep Dive
+              - paragraph [ref=e210]: A detailed walk-through of the most important part of Angular - the Core and Common modules
+            - generic [ref=e211]:
+              - link [ref=e330] [cursor=pointer]:
+                - /url: /courses/2
+                - img [ref=e331]
+                - text: View Course
+              - button [ref=e332] [cursor=pointer]:
+                - img [ref=e333]
+                - text: Edit
+          - generic [ref=e216]:
+            - img [ref=e334]
+            - generic [ref=e219]:
+              - generic [ref=e221]: RxJs In Practice Course
+              - paragraph [ref=e223]: Understand the RxJs Observable pattern, learn the RxJs Operators via practical examples
+            - generic [ref=e224]:
+              - link [ref=e335] [cursor=pointer]:
+                - /url: /courses/3
+                - img [ref=e336]
+                - text: View Course
+              - button [ref=e337] [cursor=pointer]:
+                - img [ref=e338]
+                - text: Edit
+          - generic [ref=e229]:
+            - img [ref=e339]
+            - generic [ref=e232]:
+              - generic [ref=e234]: NgRx In Depth
+              - paragraph [ref=e236]: Learn the modern Ngrx Ecosystem, including Store, Effects, Router Store, Ngrx Entity, Dev Tools and Schematics.
+            - generic [ref=e237]:
+              - link [ref=e340] [cursor=pointer]:
+                - /url: /courses/4
+                - img [ref=e341]
+                - text: View Course
+              - button [ref=e342] [cursor=pointer]:
+                - img [ref=e343]
+                - text: Edit
+          - generic [ref=e242]:
+            - img [ref=e344]
+            - generic [ref=e245]:
+              - generic [ref=e247]: Angular for Beginners
+              - paragraph [ref=e249]: Establish a solid layer of fundamentals, learn what's under the hood of Angular
+            - generic [ref=e250]:
+              - link [ref=e345] [cursor=pointer]:
+                - /url: /courses/5
+                - img [ref=e346]
+                - text: View Course
+              - button [ref=e347] [cursor=pointer]:
+                - img [ref=e348]
+                - text: Edit
+          - generic [ref=e255]:
+            - img [ref=e349]
+            - generic [ref=e258]:
+              - generic [ref=e260]: The Complete Typescript Course
+              - paragraph [ref=e262]: "Complete Guide to Typescript From Scratch: Learn the language in-depth and use it to build a Node REST API."
+            - generic [ref=e263]:
+              - link [ref=e350] [cursor=pointer]:
+                - /url: /courses/9
+                - img [ref=e351]
+                - text: View Course
+              - button [ref=e352] [cursor=pointer]:
+                - img [ref=e353]
+                - text: Edit
+          - generic [ref=e268]:
+            - img [ref=e354]
+            - generic [ref=e271]:
+              - generic [ref=e273]: Rxjs and Reactive Patterns Angular Architecture Course
+              - paragraph [ref=e275]: Learn the core RxJs Observable Pattern as well and many other Design Patterns for building Reactive Angular Applications.
+            - generic [ref=e276]:
+              - link [ref=e355] [cursor=pointer]:
+                - /url: /courses/10
+                - img [ref=e356]
+                - text: View Course
+              - button [ref=e357] [cursor=pointer]:
+                - img [ref=e358]
+                - text: Edit
+          - generic [ref=e281]:
+            - img [ref=e359]
+            - generic [ref=e284]:
+              - generic [ref=e286]: Angular Material Course
+              - paragraph [ref=e288]: Build Applications with the official Angular Widget Library
+            - generic [ref=e289]:
+              - link [ref=e360] [cursor=pointer]:
+                - /url: /courses/11
+                - img [ref=e361]
+                - text: View Course
+              - button [ref=e362] [cursor=pointer]:
+                - img [ref=e363]
+                - text: Edit
+          - generic [ref=e294]:
+            - img [ref=e364]
+            - generic [ref=e297]:
+              - generic [ref=e299]: Angular Testing Course
+              - paragraph [ref=e301]: In-depth guide to Unit Testing and E2E Testing of Angular Applications
+            - generic [ref=e302]:
+              - link [ref=e365] [cursor=pointer]:
+                - /url: /courses/12
+                - img [ref=e366]
+                - text: View Course
+              - button [ref=e367] [cursor=pointer]:
+                - img [ref=e368]
+                - text: Edit
+          - generic [ref=e307]:
+            - img [ref=e369]
+            - generic [ref=e310]:
+              - generic [ref=e312]: Serverless Angular with Firebase Course
+              - paragraph [ref=e314]: Serveless Angular with Firestore, Firebase Storage & Hosting, Firebase Cloud Functions & AngularFire
+            - generic [ref=e315]:
+              - link [ref=e370] [cursor=pointer]:
+                - /url: /courses/13
+                - img [ref=e371]
+                - text: View Course
+              - button [ref=e372] [cursor=pointer]:
+                - img [ref=e373]
+                - text: Edit
+  - dialog [ref=e377]:
+    - generic [ref=e379]:
+      - banner [ref=e380]:
+        - generic [ref=e381]: Angular Deep Dive Testing Course
+        - button "Close Icon" [active] [ref=e383] [cursor=pointer]:
+          - img "Close Icon" [ref=e384]
+      - generic [ref=e385]:
+        - textbox "Course Description" [ref=e387]: Angular Deep Dive Testing Course
+        - combobox [ref=e389] [cursor=pointer]:
+          - option "Beginner" [selected]
+          - option "Intermediate"
+          - option "Advanced"
+        - textbox [ref=e391]: 2026-06-24
+        - textbox "Long Description" [ref=e393]: This course provides a deep dive into the Angular testing ecosystem, covering everything from basic unit testing.
+      - contentinfo [ref=e394]:
+        - button "Close Icon Close" [ref=e395]:
+          - img "Close Icon" [ref=e396]
+          - text: Close
+        - button "Save Icon Save" [ref=e397]:
+          - img "Save Icon" [ref=e398]
+          - text: Save

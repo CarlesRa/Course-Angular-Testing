@@ -1,0 +1,143 @@
+- generic [ref=e2]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "Courses" [ref=e6] [cursor=pointer]:
+        - /url: /courses
+      - link "About Us" [ref=e7] [cursor=pointer]:
+        - /url: /about
+  - generic [ref=e9]:
+    - navigation [ref=e11]:
+      - button "Beginner" [ref=e12] [cursor=pointer]
+      - button "Advanced" [ref=e13] [cursor=pointer]
+    - main [ref=e14]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - img "Angular Deep Dive Testing Course" [ref=e19]
+          - generic [ref=e20]:
+            - generic [ref=e22]: Angular Deep Dive Testing Course
+            - paragraph [ref=e24]: This course provides a deep dive into the Angular testing ecosystem, covering everything from basic unit testing.
+          - generic [ref=e25]:
+            - link "View Icon View Course" [ref=e26] [cursor=pointer]:
+              - /url: /courses/1
+              - img "View Icon" [ref=e27]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e28] [cursor=pointer]:
+              - img "Edit Icon" [ref=e29]
+              - text: Edit
+        - generic [ref=e30]:
+          - img "Angular Core Deep Dive" [ref=e32]
+          - generic [ref=e33]:
+            - generic [ref=e35]: Angular Core Deep Dive
+            - paragraph [ref=e37]: A detailed walk-through of the most important part of Angular - the Core and Common modules
+          - generic [ref=e38]:
+            - link "View Icon View Course" [ref=e39] [cursor=pointer]:
+              - /url: /courses/2
+              - img "View Icon" [ref=e40]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e41] [cursor=pointer]:
+              - img "Edit Icon" [ref=e42]
+              - text: Edit
+        - generic [ref=e43]:
+          - img "RxJs In Practice Course" [ref=e45]
+          - generic [ref=e46]:
+            - generic [ref=e48]: RxJs In Practice Course
+            - paragraph [ref=e50]: Understand the RxJs Observable pattern, learn the RxJs Operators via practical examples
+          - generic [ref=e51]:
+            - link "View Icon View Course" [ref=e52] [cursor=pointer]:
+              - /url: /courses/3
+              - img "View Icon" [ref=e53]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e54] [cursor=pointer]:
+              - img "Edit Icon" [ref=e55]
+              - text: Edit
+        - generic [ref=e56]:
+          - img "NgRx In Depth" [ref=e58]
+          - generic [ref=e59]:
+            - generic [ref=e61]: NgRx In Depth
+            - paragraph [ref=e63]: Learn the modern Ngrx Ecosystem, including Store, Effects, Router Store, Ngrx Entity, Dev Tools and Schematics.
+          - generic [ref=e64]:
+            - link "View Icon View Course" [ref=e65] [cursor=pointer]:
+              - /url: /courses/4
+              - img "View Icon" [ref=e66]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e67] [cursor=pointer]:
+              - img "Edit Icon" [ref=e68]
+              - text: Edit
+        - generic [ref=e69]:
+          - img "Angular for Beginners" [ref=e71]
+          - generic [ref=e72]:
+            - generic [ref=e74]: Angular for Beginners
+            - paragraph [ref=e76]: Establish a solid layer of fundamentals, learn what's under the hood of Angular
+          - generic [ref=e77]:
+            - link "View Icon View Course" [ref=e78] [cursor=pointer]:
+              - /url: /courses/5
+              - img "View Icon" [ref=e79]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e80] [cursor=pointer]:
+              - img "Edit Icon" [ref=e81]
+              - text: Edit
+        - generic [ref=e82]:
+          - img "The Complete Typescript Course" [ref=e84]
+          - generic [ref=e85]:
+            - generic [ref=e87]: The Complete Typescript Course
+            - paragraph [ref=e89]: "Complete Guide to Typescript From Scratch: Learn the language in-depth and use it to build a Node REST API."
+          - generic [ref=e90]:
+            - link "View Icon View Course" [ref=e91] [cursor=pointer]:
+              - /url: /courses/9
+              - img "View Icon" [ref=e92]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e93] [cursor=pointer]:
+              - img "Edit Icon" [ref=e94]
+              - text: Edit
+        - generic [ref=e95]:
+          - img "Rxjs and Reactive Patterns Angular Architecture Course" [ref=e97]
+          - generic [ref=e98]:
+            - generic [ref=e100]: Rxjs and Reactive Patterns Angular Architecture Course
+            - paragraph [ref=e102]: Learn the core RxJs Observable Pattern as well and many other Design Patterns for building Reactive Angular Applications.
+          - generic [ref=e103]:
+            - link "View Icon View Course" [ref=e104] [cursor=pointer]:
+              - /url: /courses/10
+              - img "View Icon" [ref=e105]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e106] [cursor=pointer]:
+              - img "Edit Icon" [ref=e107]
+              - text: Edit
+        - generic [ref=e108]:
+          - img "Angular Material Course" [ref=e110]
+          - generic [ref=e111]:
+            - generic [ref=e113]: Angular Material Course
+            - paragraph [ref=e115]: Build Applications with the official Angular Widget Library
+          - generic [ref=e116]:
+            - link "View Icon View Course" [ref=e117] [cursor=pointer]:
+              - /url: /courses/11
+              - img "View Icon" [ref=e118]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e119] [cursor=pointer]:
+              - img "Edit Icon" [ref=e120]
+              - text: Edit
+        - generic [ref=e121]:
+          - img "Angular Testing Course" [ref=e123]
+          - generic [ref=e124]:
+            - generic [ref=e126]: Angular Testing Course
+            - paragraph [ref=e128]: In-depth guide to Unit Testing and E2E Testing of Angular Applications
+          - generic [ref=e129]:
+            - link "View Icon View Course" [ref=e130] [cursor=pointer]:
+              - /url: /courses/12
+              - img "View Icon" [ref=e131]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e132] [cursor=pointer]:
+              - img "Edit Icon" [ref=e133]
+              - text: Edit
+        - generic [ref=e134]:
+          - img "Serverless Angular with Firebase Course" [ref=e136]
+          - generic [ref=e137]:
+            - generic [ref=e139]: Serverless Angular with Firebase Course
+            - paragraph [ref=e141]: Serveless Angular with Firestore, Firebase Storage & Hosting, Firebase Cloud Functions & AngularFire
+          - generic [ref=e142]:
+            - link "View Icon View Course" [ref=e143] [cursor=pointer]:
+              - /url: /courses/13
+              - img "View Icon" [ref=e144]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e145] [cursor=pointer]:
+              - img "Edit Icon" [ref=e146]
+              - text: Edit

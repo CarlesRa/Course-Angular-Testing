@@ -1,0 +1,52 @@
+- generic [ref=e2]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "Courses" [ref=e6] [cursor=pointer]:
+        - /url: /courses
+      - link "About Us" [ref=e7] [cursor=pointer]:
+        - /url: /about
+  - generic [ref=e9]:
+    - navigation [ref=e11]:
+      - button "Beginner" [ref=e12] [cursor=pointer]
+      - button "Advanced" [active] [ref=e13] [cursor=pointer]
+    - main [ref=e14]:
+      - generic [ref=e148]:
+        - generic [ref=e149]:
+          - img "Angular Security Course - Web Security Fundamentals" [ref=e151]
+          - generic [ref=e152]:
+            - generic [ref=e154]: Angular Security Course - Web Security Fundamentals
+            - paragraph [ref=e156]: Learn Web Security Fundamentals and apply them to defend an Angular / Node Application from multiple types of attacks.
+          - generic [ref=e157]:
+            - link "View Icon View Course" [ref=e158] [cursor=pointer]:
+              - /url: /courses/6
+              - img "View Icon" [ref=e159]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e160] [cursor=pointer]:
+              - img "Edit Icon" [ref=e161]
+              - text: Edit
+        - generic [ref=e162]:
+          - img "Angular PWA - Progressive Web Apps Course" [ref=e164]
+          - generic [ref=e165]:
+            - generic [ref=e167]: Angular PWA - Progressive Web Apps Course
+            - paragraph [ref=e169]: Learn Angular Progressive Web Applications, build the future of the Web Today.
+          - generic [ref=e170]:
+            - link "View Icon View Course" [ref=e171] [cursor=pointer]:
+              - /url: /courses/7
+              - img "View Icon" [ref=e172]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e173] [cursor=pointer]:
+              - img "Edit Icon" [ref=e174]
+              - text: Edit
+        - generic [ref=e175]:
+          - 'img "Angular Advanced Library Laboratory: Build Your Own Library" [ref=e177]'
+          - generic [ref=e178]:
+            - generic [ref=e180]: "Angular Advanced Library Laboratory: Build Your Own Library"
+            - paragraph [ref=e182]: Learn Advanced Angular functionality typically used in Library Development. Advanced Components, Directives, Testing, Npm
+          - generic [ref=e183]:
+            - link "View Icon View Course" [ref=e184] [cursor=pointer]:
+              - /url: /courses/8
+              - img "View Icon" [ref=e185]
+              - text: View Course
+            - button "Edit Icon Edit" [ref=e186] [cursor=pointer]:
+              - img "Edit Icon" [ref=e187]
+              - text: Edit
